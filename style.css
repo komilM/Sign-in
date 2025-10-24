@@ -1,0 +1,64 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+.login-card {
+    display: flex;
+    gap: 160px;
+}
+
+
+.login{
+    width: 404px;
+    height: 583px;
+    margin-top: 230px;
+    margin-left: 175px;
+    gap: 15px;
+}
+
+
+input {
+    width: 404px;
+    height: 32px;
+    border-radius: 10px;
+    border: 1px solid #D9D9D9;
+    padding-left: 10px;
+}
+
+
+.login-btn {
+    width: 404px;   
+    height: 35px;
+    text-align: center;
+    color: white;
+    background-color: #3A5B22;
+    border: 1px solid #3A5B22;
+    border-radius: 10px;
+    font-size: 13px;
+    font-weight: 700;
+    margin-top: 20px;
+}
+
+
+h4 {
+    margin-top: 15px;
+}
+
+.or {
+    margin-top: 47px;
+    text-align: center;
+}
+
+
+.google{
+    margin-top: 47px;
+}
+
+
+.Sign {
+    text-align: center;
+    margin-top: 10px;
+}
